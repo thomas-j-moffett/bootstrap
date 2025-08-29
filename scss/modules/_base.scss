@@ -1,0 +1,8 @@
+// Configuration 
+//TJM: This is needed for each module so that each module has the data it needs to compile.
+@import "../functions";
+@import "../variables";
+@import "../variables-dark";
+@import "../maps";
+@import "../mixins";
+@import "../utilities";
